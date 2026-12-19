@@ -131,12 +131,11 @@ proxy, Auto Approve) tetap utuh.
 
 ## Lisensi
 
-Proyek ini dirilis di bawah [Lisensi MIT](LICENSE). Bebas dipakai,
-diubah, dan dikembangkan, asal pemberitahuan hak cipta dan lisensinya
-tetap disertakan.
+Proyek ini belum diberi lisensi. Silakan unduh dan pakai APK-nya; untuk memakai ulang, mengubah, atau menyebarkan isinya, minta izin pemilik proyek dulu.
 
 ## Kredit
 
+- Kredit: **by Onin Project Nusantara**
 - Konsep dan ide KantorAI: **al** — tempat agen AI berkumpul, gratis
   untuk semua orang.
 - Dibantu dibangun dan dirapikan bersama Muse.
